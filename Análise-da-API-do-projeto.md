@@ -1,6 +1,6 @@
 # `Disney API`
 Criada pela engenheira de software Manu Castrillon, para a obtenção de informações sobre os personagens da Disney.
-## Links:
+## Links
 * [Acesso](https://api.disneyapi.dev/)
 * [Documentação](https://disneyapi.dev/docs/)
 ## Métodos
