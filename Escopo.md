@@ -3,8 +3,7 @@ Um aplicativo que disponibiliza para o usuário um campo de pesquisa, onde ele p
 Como resultado da pesquisa, o app retornará os dados do personagem. Será possível favoritar personagens também.
 * Método: `filterCharacter`
 # "Quem Sou Eu?"
-"Quem sou eu?" É um jogo dinâmico, onde a aplicação apresenta dados de personagens aleatórios com o intuito do usuário acertar. Exemplo: Dica 1 aparece,
-e o usuário tem a chance de acertar, se o usuário errar, aparece a Dica 2 e assim por diante até a Dica 5. Se errar na última, ele perde e o resultado aparece.
+"Quem sou eu?" É um jogo dinâmico, onde a aplicação apresenta apenas uma parte da imagem de um personagem e é dado uma chance ao usuário de adivinhar o nome do personagem apresentado. Se o usuário acertar, toda a imagem é apresentada, já caso ele erra, outra parte da imagem é revelada e ele possui outra chance.
 * Método: `getOneCharacter`
 # Lista de personagens
 Na tela inicial, aparecerá personagens diferentes toda vez que ela for iniciada.
