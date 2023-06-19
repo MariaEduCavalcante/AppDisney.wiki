@@ -11,3 +11,4 @@ Aplicativo sobre os personagens da Disney, contendo a possibilidade de pesquisa,
 * [Escopo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Escopo)
 * [Protótipo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Prot%C3%B3tipo)
 * [Diagramas](https://github.com/MariaEduCavalcante/AppDisney/wiki/Diagramas)
+* [Descritivo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Descritivo)
