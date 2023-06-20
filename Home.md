@@ -4,7 +4,7 @@
 
 Aplicativo sobre os personagens da Disney, contendo a possibilidade de pesquisa, testes e outras funções, desenvolvido com base na Disney API.
 
-`Vídeo de funcionamento:`[YouTube]()
+`Vídeo de funcionamento:`[YouTube](https://youtu.be/u-XHhvlUD8M)
 
 ## Documentação
 * [Análise Da API](https://github.com/MariaEduCavalcante/AppDisney/wiki/An%C3%A1lise-da-API-do-projeto)
