@@ -2,7 +2,7 @@
 > Desenvolvido por Maria Eduarda Cavalcante
 
 * [Documentação - Nova API](https://github.com/MariaEduCavalcante/AppDisney/wiki/M%C3%BAsicas-Disney-%E2%80%90-API)
-* [Mudanças no aplicativo](https://github.com/MariaEduCavalcante/AppDisney.wiki.git)
+* [Mudanças no aplicativo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Escopo-de-Atualiza%C3%A7%C3%B5es)
 
 ***
 
