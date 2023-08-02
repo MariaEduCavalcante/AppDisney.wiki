@@ -4,7 +4,10 @@
 
 Aplicativo sobre os personagens da Disney e músicas dos filmes, contendo a possibilidade de pesquisa, testes e outras funções, desenvolvido com base em API.
 
-`Vídeo de funcionamento:`[YouTube](https://youtu.be/u-XHhvlUD8M)
+`Vídeo de funcionamento:` [YouTube](https://youtu.be/u-XHhvlUD8M)
+
+## Documentação da nova API do aplicativo
+> Desenvolvida por Maria Eduarda Cavalcante
 
 ## Documentação
 * [Análise Da API](https://github.com/MariaEduCavalcante/AppDisney/wiki/An%C3%A1lise-da-API-do-projeto)
