@@ -1,8 +1,8 @@
 ## Atualizações do Aplicativo - 3° Bimestre
 > Desenvolvido por Maria Eduarda Cavalcante
 
-* [Documentação - Nova API](ADSD)
-* [Mudanças no aplicativo](vvjhb)
+* [Documentação - Nova API](https://github.com/MariaEduCavalcante/AppDisney/wiki/M%C3%BAsicas-Disney-%E2%80%90-API)
+* [Mudanças no aplicativo](https://github.com/MariaEduCavalcante/AppDisney.wiki.git)
 
 ***
 
