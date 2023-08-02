@@ -1,3 +1,11 @@
+## Atualizações do Aplicativo - 3° Bimestre
+> Desenvolvido por Maria Eduarda Cavalcante
+
+* [Documentação - Nova API](ADSD)
+* [Mudanças no aplicativo](vvjhb)
+
+***
+
 # Disney
 
 > Projeto desenvolvido por Adriel Massagli e Maria Eduarda Cavalcante.
@@ -6,11 +14,8 @@ Aplicativo sobre os personagens da Disney e músicas dos filmes, contendo a poss
 
 `Vídeo de funcionamento:` [YouTube](https://youtu.be/u-XHhvlUD8M)
 
-## Documentação da nova API do aplicativo
-> Desenvolvida por Maria Eduarda Cavalcante
-
 ## Documentação
-* [Análise Da API](https://github.com/MariaEduCavalcante/AppDisney/wiki/An%C3%A1lise-da-API-do-projeto)
+* [Análise da API](https://github.com/MariaEduCavalcante/AppDisney/wiki/An%C3%A1lise-da-API-do-projeto)
 * [Escopo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Escopo)
 * [Protótipo](https://github.com/MariaEduCavalcante/AppDisney/wiki/Prot%C3%B3tipo)
 * [Diagramas](https://github.com/MariaEduCavalcante/AppDisney/wiki/Diagramas)
