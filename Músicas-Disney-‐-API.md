@@ -10,10 +10,11 @@ A API de Músicas da Disney é pensada para manter controle de músicas dos stú
 * PUT : Permite atualizar algum dado como, por exemplo, atualizar a avaliação de um filme. 
 
 # Diagrama de Classe
-![MusicDisney drawio (2)](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/b14d98ae-967c-483d-b23b-7580b230762e)
+![MusicDisney drawio (5)](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/5afad72d-95e7-4168-82b4-9a80b9d1fe7b)
 
 # MER
-![mer drawio](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/14bb42e3-756c-44ca-beb2-aac617ee78ee)
+![mer drawio (1)](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/a5edbfef-384f-4beb-aab9-47fb6842ce1c)
+
 
 # Banco de Dados
 ![db](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/ab1fe37d-f396-448a-a475-02caab9de5cf)
