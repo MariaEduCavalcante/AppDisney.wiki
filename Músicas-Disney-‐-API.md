@@ -19,9 +19,25 @@ A API de Músicas da Disney é pensada para manter controle de músicas dos stú
 # Rotas
 Rotas para interagir e fazer mudanças nas tabelas.
 * ## Song
+Método | Endpoint | Funcionalidade
+:----:|:------:|:-----:
+GET| |Consultar um música específica 
+GET| |Consultar músicas por um filme
+POST| |Adicionar uma nova música
+PUT| |Atualizar a posição de uma música específica
 
 * ## Film
+Método | Endpoint | Funcionalidade
+:----:|:------:|:-----:
+GET| |Consultar um filme específica 
+GET| |Consultar filmes pelo estilo
+PUT| |Atualizar a avaliação de um filme específico
 
 * ## Composer
+Método | Endpoint | Funcionalidade
+:----:|:------:|:-----:
+GET| |Consultar um compositor específico
+POST| |Adicionar um novo compositor
+
 
 
