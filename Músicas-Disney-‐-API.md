@@ -15,6 +15,9 @@ A API de Músicas da Disney é pensada para manter controle de músicas dos stú
 # MER
 ![mer drawio](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/14bb42e3-756c-44ca-beb2-aac617ee78ee)
 
+# Banco de Dados
+![db](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/ab1fe37d-f396-448a-a475-02caab9de5cf)
+
 ***
 # Rotas
 Rotas para interagir e fazer mudanças nas tabelas.
