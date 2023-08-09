@@ -1,18 +1,27 @@
 > Desenvolvida por Maria Eduarda Cavalcante
 
-Descrição da Api e bla bla bla
+A API de Músicas da Disney é pensada para manter controle de músicas dos stúdios Disney, assim como os filmes em que elas aparecem e seus compositores. Sendo possível consultar todas as informações já presente, cadastrar novas composições e compositores, além de atualizar os filmes já vistos e as músicas favoritas.
 
 `Resposta em formato JSON`
 
 # Métodos Gerais
+* GET : Permite a consulta de dados.
+* POST : Permite cadastrar novos dados como, por exemplo, adicionar uma nova música à tabela de músicas.
+* PUT : Permite atualizar algum dado como, por exemplo, atualizar a avaliação de um filme. 
 
 # Diagrama de Classe
-(img aq)
+![MusicDisney drawio (2)](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/b14d98ae-967c-483d-b23b-7580b230762e)
+
+# MER
+![mer drawio](https://github.com/MariaEduCavalcante/AppDisney/assets/101808675/14bb42e3-756c-44ca-beb2-aac617ee78ee)
 
 ***
+# Rotas
+Rotas para interagir e fazer mudanças nas tabelas.
+* ## Song
 
-## Songs
+* ## Film
 
-## Films
+* ## Composer
 
 
