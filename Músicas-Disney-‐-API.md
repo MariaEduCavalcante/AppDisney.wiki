@@ -28,7 +28,7 @@ Método | Endpoint | Funcionalidade
 GET| |Consultar uma música específica 
 GET| |Consultar músicas por um filme
 POST| |Adicionar uma nova música
-PUT| |Atualizar a posição de uma música específica
+PUT| |Atualizar a lista de favoritos
 
 * ## Film
 Método | Endpoint | Funcionalidade
