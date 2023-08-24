@@ -25,23 +25,27 @@ Rotas para interagir e fazer mudanças nas tabelas.
 * ## Song
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar uma música específica 
+GET| |Consultar todas as músicas
 GET| |Consultar músicas por um filme
 POST| |Adicionar uma nova música
-PUT| |Atualizar a lista de favoritos
 
 * ## Film
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar um filme específico
-GET| |Consultar filmes pelo estilo
+GET| |Consultar todos os filmes
+GET| |Consultar filmes pela categoria
 PUT| |Atualizar a avaliação de um filme específico
 
 * ## Composer
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar um compositor específico
+GET| |Consultar todos com compositores
+GET| |Consultar um compositor específico por nome
 
-
+* ## Favorites
+Método | Endpoint | Funcionalidade
+:----:|:------:|:-----:
+GET| |Consultar todos os favoritos
+PUT| |Atualizar a música de determinada posição
 
 
