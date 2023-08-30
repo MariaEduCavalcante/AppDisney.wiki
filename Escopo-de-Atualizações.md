@@ -3,9 +3,11 @@
 Com a nova API será possível montar uma playlist de até cinco músicas, escolhendo em qual posição de 1 até 5 cada composição irá ficar. 
 # Avaliação de Filmes
 Será possível manter controle dos filmes da Disney já assistidos por meio de uma avaliação para cada um deles, que ficará registrada na API.
-# Pesquisas
-Serão adicionadas mais duas pesquisas, sendo elas:
+# Consultas
+Serão adicionadas três diferentes tipos de consulta, sendo elas:
 * ## Músicas
-A pesquisa de músicas poderá ser feita por meio de um filme em específico ou então pelo seu próprio nome. Quando pesquisada por um filme, o resultado será todas as músicas presentes no longa-metragem e suas informações, já no outro caso, o resultado será uma única música.
+A consulta de músicas poderá ser feita por meio de um filme em específico . Quando feita por um filme, o resultado será todas as músicas presentes no longa-metragem e suas informações.
 * ## Filmes
-A consulta de filmes pode ocorrer tanto pelo nome da obra, quanto pelo estilo de filme, podendo ser animação ou Live-Action. Quando ocorrer de utilizar o nome do longa-metragem para pesquisa, um único resultado é apresentado junto com as informações do filma. Porém, quando a pesquisa for por estilo, o resultado será a lista de filmes.
+A consulta de filmes pode ocorrer pelo estilo de filme, podendo ser animação ou Live-Action. Quando a consulta for por estilo, o resultado será a lista de filmes, junto com suas informações.
+# Pesquisa de Compositores
+A pesquisa de compositores deve ser feita por meio do nome do escritor, e o resultado será as informações do compositor em questão. 
