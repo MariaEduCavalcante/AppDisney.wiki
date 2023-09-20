@@ -4,7 +4,16 @@ Criada para a obtenção de informações sobre diferentes receitas e restaurant
 * [Acesso](https://spoonacular.com/food-api)
 * [Documentação](https://spoonacular.com/food-api/docs)
 ## Métodos
-Autenticação é necessária e a chave de acesso é gerada após o cadastrado. Será utilizado o método GET.
+Será utilizado o método GET.
+
+* Autenticação
+
+  É necessária e a chave de acesso é gerada após o cadastrado. 
+
+  `apiKey` : O código que permite acesso 
+
+  **Exemplo:**
+  `https://api.spoonacular.com/recipes/716429/information?apiKey=YOUR-API-KEY&titleMatch=pasta`
 ## endpoints
 1. Search Recipes
 > Retorna uma lista de receitas filtradas por diferentes parâmetros
